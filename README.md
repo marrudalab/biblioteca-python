@@ -1,6 +1,6 @@
 # Biblioteca em Python
 
-Repositório público: https://github.com/MarkusEagle39/biblioteca-python
+Repositório público: https://github.com/marrudalab/biblioteca-python
 
 Este projeto organiza livros, usuários e empréstimos pelo terminal. A ideia é praticar funções, listas, dicionários e testes em Python com um exemplo de biblioteca.
 
