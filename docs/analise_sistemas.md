@@ -82,7 +82,7 @@ Foram executados 24 testes automatizados com pytest, todos aprovados. Eles cobre
 
 Execução: python3 -m pytest -q. Os testes usam dados fictícios, uma fixture para criar estados independentes e monkeypatch para simular entradas do terminal.
 
-O repositório Git local tem commits por etapa e branches de gerenciamento, testes e documentação, integradas à main. O projeto está publicado em github.com/MarkusEagle39/biblioteca-python. O mesmo endereço está no arquivo meu_projeto_github.txt.
+O repositório Git local tem commits por etapa e branches de gerenciamento, testes e documentação, integradas à main. O projeto está publicado em github.com/marrudalab/biblioteca-python. O mesmo endereço está no arquivo meu_projeto_github.txt.
 
 ## 8. Casos de uso
 
